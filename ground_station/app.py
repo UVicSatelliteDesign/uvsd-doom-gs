@@ -4,6 +4,7 @@ import time
 from pathlib import Path
 
 import numpy as np
+from command_page import CommandPage
 
 # import sdl3
 from PyQt6 import QtGui
@@ -59,6 +60,7 @@ class MainWindow(QMainWindow):
         tabs.addTab(KeyRecordingPage(), "Keystrokes")
         tabs.addTab(VideoFeedPage(), "DOOM Viewer")
         tabs.addTab(QWidget(), "Satellite Status")
+        tabs.addTab(CommandPage(), "Commands")
         tabs.addTab(TelemetryPage(), "Telemetry")
 
         self.setCentralWidget(tabs)
